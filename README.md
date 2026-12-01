@@ -70,3 +70,9 @@ assumption is therefore adequate for this run's tritium analysis.
   flagged and interpolated over.
 - **Partial record:** ROSY stopped after 5.87 h of the 12 h irradiation. `BABY_FLiBe_run1_1154.h5`
   is only the first 39 min of the same acquisition and isn't needed.
+
+## License
+
+The code and notebook in this repository are licensed under the [Apache License 2.0](LICENSE).
+The data are not stored here. The notebook downloads them from Zenodo record
+[17715864](https://zenodo.org/records/17715864), which is licensed CC-BY-4.0 by the LIBRA project.
