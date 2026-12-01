@@ -1,0 +1,3 @@
+libra-toolbox @ git+https://github.com/LIBRA-project/libra-toolbox@v0.10
+ipykernel
+nbclient
